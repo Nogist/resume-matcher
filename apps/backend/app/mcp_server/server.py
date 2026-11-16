@@ -14,6 +14,8 @@ from app.mcp_server import tools
 from app.pdf import close_pdf_renderer
 from app.scripts.migrate_tinydb_to_sqlite import migrate
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 INSTRUCTIONS = """\

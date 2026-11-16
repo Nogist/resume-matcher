@@ -175,6 +175,8 @@ def main():
     """Entry point for the project.scripts console script."""
     import uvicorn
 
+import utils.transport
+import utils.session
     uvicorn.run(
         "app.main:app",
         host=settings.host,
